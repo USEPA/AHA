@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 Hello, welcome to AHA.
 
 This is an R Shiny application that tries to allow viewers new perspectives on CAMD data.
